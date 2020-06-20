@@ -15,11 +15,11 @@ Following this work, M. Geiser worked on [morphological analysis of Tigrinya] (h
 
 For example, the word ኣይፈለጠን is analyzed by HornMorpho as follows: the grammatical transformation of the root word ፈለጠ, with linguistic features – third person masculine subject, and perfective and negative grammatically.
 
-`import l3`
-`l3.anal('ti', 'ኣይፈለጠን')`
-`POS: verb, root: <flT>, citation: ፈለጠ`
-`subject: 3, sing, masc`
-`grammar: perfective, negative`
+	import l3
+	l3.anal('ti', 'ኣይፈለጠን')
+	POS: verb, root: <flT>, citation: ፈለጠ
+	subject: 3, sing, masc
+	grammar: perfective, negative
 
 HornMorpho can also work backward, meaning giving a root word and grammatical features, it can derive the compound Tigrinya words. This is a good work that could enrich the corpus with correct grammatical derivation, but HornMorpho lucks completeness. The work only covers Tigrinya Verbs. Tigrinya Nouns, adjectives are not covered. Also there are some patterns of Tigrinya verbs that are not covered.
 
